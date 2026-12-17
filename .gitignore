@@ -1,0 +1,14 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+# Java
+*.class
+# Secrets
+.env
+*.env
